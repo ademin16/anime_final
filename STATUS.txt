@@ -1,0 +1,5 @@
+status=SUCCESS
+built=local-devkitpro-container-rootfs (devkitpro/devkita64 image, gcc 15.2.0)
+reason=GitHub Actions unavailable: Muse GitHub App lacks Workflows permission (cannot write .github/workflows/*) and git-trees API (push_files blocked); build reproduced with the identical devkitPro toolchain the workflow would use
+nro_size=704512
+nro_sha256=2356440683082a91e2301607a150e8ae93a62069073fc8e34a039e7f21c3b3ae
