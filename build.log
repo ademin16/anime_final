@@ -1,0 +1,19 @@
+main.c
+/root/unluck-app/source/main.c:50:12: warning: 'file_exists' defined but not used [-Wunused-function]
+   50 | static int file_exists(const char *path) {
+      |            ^~~~~~~~~~~
+/root/unluck-app/source/main.c: In function 'do_install':
+/root/unluck-app/source/main.c:42:33: warning: '%s' directive output may be truncated writing up to 1199 bytes into a region of size 1024 [-Wformat-truncation=]
+   42 |     snprintf(buf, sizeof(buf), "%s", filepath);
+      |                                 ^~
+......
+  394 |         ensure_parent_dirs(outpath);
+      |                            ~~~~~~~
+In function 'ensure_parent_dirs',
+    inlined from 'extract_zip' at /root/unluck-app/source/main.c:394:9,
+    inlined from 'do_install' at /root/unluck-app/source/main.c:458:13:
+/root/unluck-app/source/main.c:42:5: note: 'snprintf' output between 1 and 1200 bytes into a destination of size 1024
+   42 |     snprintf(buf, sizeof(buf), "%s", filepath);
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+linking unluck.elf
+built ... unluck.nro
